@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "fireApp",
-    "slug": "fireApp",
+    "name": "sample",
+    "slug": "sample",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,10 +20,27 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.kimkyungsoo.sample",
+      "googleServicesFile": "./android/app/google-services.json",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "POST_NOTIFICATIONS"
+      ],
+      "usesCleartextTraffic": true
     },
+    
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "notification": {
+      "vapidPublicKey": "BNAtVlRY6ZmMgVHXhRIWmxHaApyCeHILK1kY0YM60S1_Y_NRmeurlFTBgnHkKNCbXWaVHZa0BIIFMIP_66NCpR4"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "aa7a8789-1eb1-429d-8787-e0b3b806c085"
+      }
     }
   }
 }
